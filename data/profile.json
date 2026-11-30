@@ -1,9 +1,9 @@
 {
  "user": "xxrolypolyxx",
- "updated": "2026-11-29T18:28+00:00",
+ "updated": "2026-11-30T23:04+00:00",
  "ratings": {
   "rapid": {
-   "now": 1190,
+   "now": 1182,
    "best": 1214
   },
   "bullet": {
@@ -76,22 +76,22 @@
   },
   "rapid": {
    "all": {
-    "n": 100,
+    "n": 102,
     "w": 64,
-    "d": 7,
-    "l": 29,
-    "score": 67.5,
-    "acc": 87.6,
-    "bpg": 1.01
+    "d": 8,
+    "l": 30,
+    "score": 66.7,
+    "acc": 87.5,
+    "bpg": 1.0
    },
    "white": {
-    "n": 53,
+    "n": 55,
     "w": 34,
-    "d": 3,
-    "l": 16,
-    "score": 67.0,
+    "d": 4,
+    "l": 17,
+    "score": 65.5,
     "acc": 88.0,
-    "bpg": 1.15
+    "bpg": 1.13
    },
    "black": {
     "n": 47,
@@ -641,13 +641,13 @@
    {
     "color": "white",
     "family": "London System",
-    "n": 10,
+    "n": 12,
     "w": 6,
-    "d": 1,
-    "l": 3,
-    "score": 65.0,
-    "acc": 88.3,
-    "bpg": 1.1
+    "d": 2,
+    "l": 4,
+    "score": 58.3,
+    "acc": 87.9,
+    "bpg": 1.0
    },
    {
     "color": "black",
@@ -941,7 +941,7 @@
    "missed-threat": 5
   },
   "rapid": {
-   "hung-piece": 43,
+   "hung-piece": 44,
    "tactic-allowed": 38,
    "bad-trade": 10,
    "missed-threat": 8,
@@ -960,7 +960,7 @@
    "endgame": 28
   },
   "rapid": {
-   "opening": 24,
+   "opening": 25,
    "middlegame": 66,
    "endgame": 11
   }
@@ -982,7 +982,7 @@
    "resigned": 11,
    "abandoned": 3,
    "timeout": 5,
-   "checkmated": 10
+   "checkmated": 11
   }
  },
  "time_trouble": {
@@ -996,7 +996,7 @@
   },
   "rapid": {
    "blunders_low_clock": 9,
-   "blunders_total": 101
+   "blunders_total": 102
   }
  }
 }
