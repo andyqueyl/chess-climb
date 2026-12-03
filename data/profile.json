@@ -1,6 +1,6 @@
 {
  "user": "xxrolypolyxx",
- "updated": "2026-12-02T07:49+00:00",
+ "updated": "2026-12-03T12:14+00:00",
  "ratings": {
   "rapid": {
    "now": 1199,
@@ -76,22 +76,22 @@
   },
   "rapid": {
    "all": {
-    "n": 106,
+    "n": 107,
     "w": 66,
-    "d": 9,
+    "d": 10,
     "l": 31,
-    "score": 66.5,
+    "score": 66.4,
     "acc": 87.7,
     "bpg": 0.99
    },
    "white": {
-    "n": 57,
+    "n": 58,
     "w": 35,
-    "d": 4,
+    "d": 5,
     "l": 18,
-    "score": 64.9,
-    "acc": 88.1,
-    "bpg": 1.11
+    "score": 64.7,
+    "acc": 88.2,
+    "bpg": 1.1
    },
    "black": {
     "n": 49,
@@ -751,13 +751,13 @@
    {
     "color": "white",
     "family": "Englund Gambit",
-    "n": 8,
+    "n": 9,
     "w": 4,
-    "d": 1,
+    "d": 2,
     "l": 3,
-    "score": 56.2,
-    "acc": 91.3,
-    "bpg": 1.25
+    "score": 55.6,
+    "acc": 91.2,
+    "bpg": 1.22
    },
    {
     "color": "black",
@@ -1033,7 +1033,7 @@
    "tactic-allowed": 39,
    "bad-trade": 10,
    "missed-threat": 8,
-   "allowed-mate": 3
+   "allowed-mate": 4
   }
  },
  "blunder_phase": {
@@ -1050,7 +1050,7 @@
   "rapid": {
    "opening": 26,
    "middlegame": 66,
-   "endgame": 13
+   "endgame": 14
   }
  },
  "losses_how": {
@@ -1084,7 +1084,7 @@
   },
   "rapid": {
    "blunders_low_clock": 9,
-   "blunders_total": 105
+   "blunders_total": 106
   }
  }
 }
