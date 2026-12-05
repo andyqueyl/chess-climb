@@ -1,6 +1,6 @@
 {
  "user": "xxrolypolyxx",
- "updated": "2026-12-04T18:40+00:00",
+ "updated": "2026-12-05T18:36+00:00",
  "ratings": {
   "rapid": {
    "now": 1199,
@@ -11,38 +11,38 @@
    "best": 707
   },
   "blitz": {
-   "now": 413,
+   "now": 443,
    "best": 800
   }
  },
  "by_class": {
   "blitz": {
    "all": {
-    "n": 22,
-    "w": 13,
-    "d": 1,
-    "l": 8,
-    "score": 61.4,
-    "acc": 84.8,
-    "bpg": 1.05
+    "n": 32,
+    "w": 18,
+    "d": 2,
+    "l": 12,
+    "score": 59.4,
+    "acc": 86.0,
+    "bpg": 0.94
    },
    "white": {
-    "n": 9,
-    "w": 8,
-    "d": 0,
-    "l": 1,
-    "score": 88.9,
-    "acc": 88.0,
-    "bpg": 0.56
+    "n": 14,
+    "w": 11,
+    "d": 1,
+    "l": 2,
+    "score": 82.1,
+    "acc": 88.6,
+    "bpg": 0.43
    },
    "black": {
-    "n": 13,
-    "w": 5,
+    "n": 18,
+    "w": 7,
     "d": 1,
-    "l": 7,
-    "score": 42.3,
-    "acc": 82.6,
-    "bpg": 1.38
+    "l": 10,
+    "score": 41.7,
+    "acc": 84.0,
+    "bpg": 1.33
    }
   },
   "bullet": {
@@ -108,6 +108,17 @@
   "blitz": [
    {
     "color": "white",
+    "family": "Modern",
+    "n": 4,
+    "w": 3,
+    "d": 0,
+    "l": 1,
+    "score": 75.0,
+    "acc": 86.7,
+    "bpg": 0.25
+   },
+   {
+    "color": "white",
     "family": "Queens Gambit",
     "n": 3,
     "w": 2,
@@ -130,6 +141,17 @@
    },
    {
     "color": "black",
+    "family": "Englund Gambit",
+    "n": 2,
+    "w": 0,
+    "d": 0,
+    "l": 2,
+    "score": 0.0,
+    "acc": 84.0,
+    "bpg": 0.5
+   },
+   {
+    "color": "black",
     "family": "Ruy Lopez",
     "n": 2,
     "w": 1,
@@ -141,13 +163,13 @@
    },
    {
     "color": "white",
-    "family": "Modern",
-    "n": 1,
+    "family": "London System",
+    "n": 2,
     "w": 1,
-    "d": 0,
+    "d": 1,
     "l": 0,
-    "score": 100.0,
-    "acc": 86.3,
+    "score": 75.0,
+    "acc": 94.0,
     "bpg": 0.0
    },
    {
@@ -171,17 +193,6 @@
     "score": 0.0,
     "acc": 83.8,
     "bpg": 2.0
-   },
-   {
-    "color": "black",
-    "family": "Englund Gambit",
-    "n": 1,
-    "w": 0,
-    "d": 0,
-    "l": 1,
-    "score": 0.0,
-    "acc": 82.3,
-    "bpg": 0.0
    },
    {
     "color": "black",
@@ -292,6 +303,50 @@
     "score": 100.0,
     "acc": 86.3,
     "bpg": 2.0
+   },
+   {
+    "color": "black",
+    "family": "Scotch",
+    "n": 1,
+    "w": 0,
+    "d": 0,
+    "l": 1,
+    "score": 0.0,
+    "acc": 87.6,
+    "bpg": 1.0
+   },
+   {
+    "color": "black",
+    "family": "Center Game",
+    "n": 1,
+    "w": 1,
+    "d": 0,
+    "l": 0,
+    "score": 100.0,
+    "acc": 94.5,
+    "bpg": 0.0
+   },
+   {
+    "color": "black",
+    "family": "Giuoco Piano",
+    "n": 1,
+    "w": 0,
+    "d": 0,
+    "l": 1,
+    "score": 0.0,
+    "acc": 82.7,
+    "bpg": 1.0
+   },
+   {
+    "color": "black",
+    "family": "Bishops Opening",
+    "n": 1,
+    "w": 1,
+    "d": 0,
+    "l": 0,
+    "score": 100.0,
+    "acc": 87.5,
+    "bpg": 3.0
    }
   ],
   "bullet": [
@@ -1060,10 +1115,11 @@
  },
  "blunder_why": {
   "blitz": {
-   "tactic-allowed": 12,
-   "hung-piece": 8,
-   "missed-threat": 1,
-   "bad-trade": 2
+   "tactic-allowed": 13,
+   "hung-piece": 10,
+   "missed-threat": 2,
+   "bad-trade": 4,
+   "allowed-mate": 1
   },
   "bullet": {
    "allowed-mate": 8,
@@ -1083,8 +1139,8 @@
  "blunder_phase": {
   "blitz": {
    "opening": 2,
-   "middlegame": 14,
-   "endgame": 7
+   "middlegame": 19,
+   "endgame": 9
   },
   "bullet": {
    "opening": 47,
@@ -1100,9 +1156,9 @@
  "losses_how": {
   "blitz": {
    "timeout": 2,
-   "resigned": 2,
+   "resigned": 3,
    "abandoned": 1,
-   "checkmated": 2,
+   "checkmated": 5,
    "aborted": 1
   },
   "bullet": {
@@ -1121,7 +1177,7 @@
  "time_trouble": {
   "blitz": {
    "blunders_low_clock": 8,
-   "blunders_total": 23
+   "blunders_total": 30
   },
   "bullet": {
    "blunders_low_clock": 139,
