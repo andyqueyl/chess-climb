@@ -1,6 +1,6 @@
 {
  "user": "xxrolypolyxx",
- "updated": "2026-12-10T00:32+00:00",
+ "updated": "2026-12-11T03:00+00:00",
  "ratings": {
   "rapid": {
    "now": 1199,
@@ -11,38 +11,38 @@
    "best": 736
   },
   "blitz": {
-   "now": 627,
+   "now": 636,
    "best": 800
   }
  },
  "by_class": {
   "blitz": {
    "all": {
-    "n": 95,
-    "w": 55,
+    "n": 100,
+    "w": 58,
     "d": 4,
-    "l": 36,
+    "l": 38,
     "score": 60.0,
-    "acc": 86.5,
-    "bpg": 0.84
+    "acc": 86.6,
+    "bpg": 0.82
    },
    "white": {
-    "n": 45,
-    "w": 26,
+    "n": 48,
+    "w": 27,
     "d": 2,
-    "l": 17,
-    "score": 60.0,
-    "acc": 87.2,
+    "l": 19,
+    "score": 58.3,
+    "acc": 87.5,
     "bpg": 0.6
    },
    "black": {
-    "n": 50,
-    "w": 29,
+    "n": 52,
+    "w": 31,
     "d": 2,
     "l": 19,
-    "score": 60.0,
-    "acc": 85.9,
-    "bpg": 1.06
+    "score": 61.5,
+    "acc": 85.8,
+    "bpg": 1.02
    }
   },
   "bullet": {
@@ -109,13 +109,13 @@
    {
     "color": "white",
     "family": "Queens Pawn",
-    "n": 16,
-    "w": 9,
+    "n": 18,
+    "w": 10,
     "d": 0,
-    "l": 7,
-    "score": 56.2,
-    "acc": 86.9,
-    "bpg": 0.81
+    "l": 8,
+    "score": 55.6,
+    "acc": 87.6,
+    "bpg": 0.78
    },
    {
     "color": "white",
@@ -164,13 +164,24 @@
    {
     "color": "black",
     "family": "Giuoco Piano",
-    "n": 5,
-    "w": 3,
+    "n": 6,
+    "w": 4,
     "d": 0,
     "l": 2,
-    "score": 60.0,
-    "acc": 86.2,
-    "bpg": 0.6
+    "score": 66.7,
+    "acc": 85.7,
+    "bpg": 0.5
+   },
+   {
+    "color": "black",
+    "family": "Modern",
+    "n": 5,
+    "w": 5,
+    "d": 0,
+    "l": 0,
+    "score": 100.0,
+    "acc": 84.7,
+    "bpg": 1.0
    },
    {
     "color": "black",
@@ -184,15 +195,15 @@
     "bpg": 0.5
    },
    {
-    "color": "black",
-    "family": "Modern",
+    "color": "white",
+    "family": "Indian Game",
     "n": 4,
-    "w": 4,
+    "w": 1,
     "d": 0,
-    "l": 0,
-    "score": 100.0,
-    "acc": 84.9,
-    "bpg": 1.25
+    "l": 3,
+    "score": 25.0,
+    "acc": 86.3,
+    "bpg": 0.75
    },
    {
     "color": "white",
@@ -225,17 +236,6 @@
     "l": 1,
     "score": 66.7,
     "acc": 91.0,
-    "bpg": 0.67
-   },
-   {
-    "color": "white",
-    "family": "Indian Game",
-    "n": 3,
-    "w": 1,
-    "d": 0,
-    "l": 2,
-    "score": 33.3,
-    "acc": 85.4,
     "bpg": 0.67
    },
    {
@@ -1203,8 +1203,8 @@
  },
  "blunder_why": {
   "blitz": {
-   "tactic-allowed": 31,
-   "hung-piece": 33,
+   "tactic-allowed": 32,
+   "hung-piece": 34,
    "missed-threat": 7,
    "bad-trade": 7,
    "allowed-mate": 2
@@ -1227,7 +1227,7 @@
  "blunder_phase": {
   "blitz": {
    "opening": 10,
-   "middlegame": 54,
+   "middlegame": 56,
    "endgame": 16
   },
   "bullet": {
@@ -1246,7 +1246,7 @@
    "timeout": 6,
    "resigned": 9,
    "abandoned": 3,
-   "checkmated": 17,
+   "checkmated": 19,
    "aborted": 1
   },
   "bullet": {
@@ -1265,7 +1265,7 @@
  "time_trouble": {
   "blitz": {
    "blunders_low_clock": 17,
-   "blunders_total": 80
+   "blunders_total": 82
   },
   "bullet": {
    "blunders_low_clock": 193,
