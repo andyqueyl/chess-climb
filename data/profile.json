@@ -1,6 +1,6 @@
 {
  "user": "xxrolypolyxx",
- "updated": "2026-12-12T03:00+00:00",
+ "updated": "2026-12-13T01:46+00:00",
  "ratings": {
   "rapid": {
    "now": 1199,
@@ -11,38 +11,38 @@
    "best": 736
   },
   "blitz": {
-   "now": 704,
+   "now": 674,
    "best": 800
   }
  },
  "by_class": {
   "blitz": {
    "all": {
-    "n": 118,
-    "w": 72,
-    "d": 5,
-    "l": 41,
-    "score": 63.1,
-    "acc": 86.6,
-    "bpg": 0.86
+    "n": 127,
+    "w": 74,
+    "d": 7,
+    "l": 46,
+    "score": 61.0,
+    "acc": 86.5,
+    "bpg": 0.85
    },
    "white": {
-    "n": 58,
-    "w": 35,
-    "d": 2,
-    "l": 21,
-    "score": 62.1,
-    "acc": 87.3,
-    "bpg": 0.66
+    "n": 62,
+    "w": 36,
+    "d": 3,
+    "l": 23,
+    "score": 60.5,
+    "acc": 87.2,
+    "bpg": 0.68
    },
    "black": {
-    "n": 60,
-    "w": 37,
-    "d": 3,
-    "l": 20,
-    "score": 64.2,
-    "acc": 85.8,
-    "bpg": 1.07
+    "n": 65,
+    "w": 38,
+    "d": 4,
+    "l": 23,
+    "score": 61.5,
+    "acc": 85.9,
+    "bpg": 1.02
    }
   },
   "bullet": {
@@ -109,57 +109,57 @@
    {
     "color": "white",
     "family": "Queens Pawn",
-    "n": 21,
+    "n": 22,
     "w": 12,
-    "d": 0,
+    "d": 1,
     "l": 9,
-    "score": 57.1,
+    "score": 56.8,
     "acc": 87.2,
-    "bpg": 0.76
+    "bpg": 0.82
    },
    {
     "color": "white",
     "family": "London System",
-    "n": 13,
+    "n": 14,
     "w": 8,
     "d": 1,
-    "l": 4,
-    "score": 65.4,
-    "acc": 86.5,
-    "bpg": 0.77
+    "l": 5,
+    "score": 60.7,
+    "acc": 86.4,
+    "bpg": 0.79
    },
    {
     "color": "black",
     "family": "Modern",
-    "n": 10,
+    "n": 12,
     "w": 9,
     "d": 1,
-    "l": 0,
-    "score": 95.0,
-    "acc": 85.2,
-    "bpg": 1.1
+    "l": 2,
+    "score": 79.2,
+    "acc": 85.4,
+    "bpg": 1.0
    },
    {
     "color": "black",
     "family": "Englund Gambit",
-    "n": 9,
+    "n": 11,
     "w": 3,
-    "d": 1,
-    "l": 5,
-    "score": 38.9,
-    "acc": 86.1,
-    "bpg": 1.44
+    "d": 2,
+    "l": 6,
+    "score": 36.4,
+    "acc": 86.7,
+    "bpg": 1.18
    },
    {
     "color": "white",
     "family": "Modern",
-    "n": 8,
+    "n": 9,
     "w": 5,
     "d": 0,
-    "l": 3,
-    "score": 62.5,
-    "acc": 87.8,
-    "bpg": 0.12
+    "l": 4,
+    "score": 55.6,
+    "acc": 87.5,
+    "bpg": 0.22
    },
    {
     "color": "white",
@@ -424,6 +424,28 @@
     "score": 100.0,
     "acc": 93.2,
     "bpg": 0.0
+   },
+   {
+    "color": "white",
+    "family": "Old Benoni",
+    "n": 1,
+    "w": 1,
+    "d": 0,
+    "l": 0,
+    "score": 100.0,
+    "acc": 83.7,
+    "bpg": 0.0
+   },
+   {
+    "color": "black",
+    "family": "Reti Opening",
+    "n": 1,
+    "w": 1,
+    "d": 0,
+    "l": 0,
+    "score": 100.0,
+    "acc": 79.2,
+    "bpg": 1.0
    }
   ],
   "bullet": [
@@ -1203,11 +1225,11 @@
  },
  "blunder_why": {
   "blitz": {
-   "tactic-allowed": 42,
+   "tactic-allowed": 47,
    "hung-piece": 42,
    "missed-threat": 9,
    "bad-trade": 7,
-   "allowed-mate": 2
+   "allowed-mate": 3
   },
   "bullet": {
    "allowed-mate": 11,
@@ -1226,9 +1248,9 @@
  },
  "blunder_phase": {
   "blitz": {
-   "opening": 14,
-   "middlegame": 69,
-   "endgame": 19
+   "opening": 16,
+   "middlegame": 72,
+   "endgame": 20
   },
   "bullet": {
    "opening": 56,
@@ -1244,9 +1266,9 @@
  "losses_how": {
   "blitz": {
    "timeout": 7,
-   "resigned": 11,
+   "resigned": 12,
    "abandoned": 3,
-   "checkmated": 19,
+   "checkmated": 23,
    "aborted": 1
   },
   "bullet": {
@@ -1265,7 +1287,7 @@
  "time_trouble": {
   "blitz": {
    "blunders_low_clock": 22,
-   "blunders_total": 102
+   "blunders_total": 108
   },
   "bullet": {
    "blunders_low_clock": 193,
