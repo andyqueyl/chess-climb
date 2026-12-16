@@ -1,6 +1,6 @@
 {
  "user": "xxrolypolyxx",
- "updated": "2026-12-15T07:17+00:00",
+ "updated": "2026-12-16T04:39+00:00",
  "ratings": {
   "rapid": {
    "now": 1199,
@@ -11,19 +11,19 @@
    "best": 736
   },
   "blitz": {
-   "now": 707,
+   "now": 712,
    "best": 800
   }
  },
  "by_class": {
   "blitz": {
    "all": {
-    "n": 155,
-    "w": 90,
+    "n": 156,
+    "w": 91,
     "d": 8,
     "l": 57,
-    "score": 60.6,
-    "acc": 86.7,
+    "score": 60.9,
+    "acc": 86.8,
     "bpg": 0.83
    },
    "white": {
@@ -36,13 +36,13 @@
     "bpg": 0.74
    },
    "black": {
-    "n": 77,
-    "w": 44,
+    "n": 78,
+    "w": 45,
     "d": 4,
     "l": 29,
-    "score": 59.7,
-    "acc": 86.2,
-    "bpg": 0.92
+    "score": 60.3,
+    "acc": 86.3,
+    "bpg": 0.91
    }
   },
   "bullet": {
@@ -196,6 +196,17 @@
    },
    {
     "color": "black",
+    "family": "Scotch",
+    "n": 5,
+    "w": 3,
+    "d": 0,
+    "l": 2,
+    "score": 60.0,
+    "acc": 86.5,
+    "bpg": 0.4
+   },
+   {
+    "color": "black",
     "family": "Italian",
     "n": 5,
     "w": 4,
@@ -204,17 +215,6 @@
     "score": 80.0,
     "acc": 91.9,
     "bpg": 0.8
-   },
-   {
-    "color": "black",
-    "family": "Scotch",
-    "n": 4,
-    "w": 2,
-    "d": 0,
-    "l": 2,
-    "score": 50.0,
-    "acc": 85.6,
-    "bpg": 0.5
    },
    {
     "color": "white",
