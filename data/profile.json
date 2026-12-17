@@ -1,6 +1,6 @@
 {
  "user": "xxrolypolyxx",
- "updated": "2026-12-16T19:45+00:00",
+ "updated": "2026-12-17T16:13+00:00",
  "ratings": {
   "rapid": {
    "now": 1199,
@@ -11,19 +11,19 @@
    "best": 736
   },
   "blitz": {
-   "now": 743,
+   "now": 725,
    "best": 800
   }
  },
  "by_class": {
   "blitz": {
    "all": {
-    "n": 165,
+    "n": 167,
     "w": 98,
     "d": 8,
-    "l": 59,
-    "score": 61.8,
-    "acc": 86.8,
+    "l": 61,
+    "score": 61.1,
+    "acc": 86.7,
     "bpg": 0.8
    },
    "white": {
@@ -36,12 +36,12 @@
     "bpg": 0.71
    },
    "black": {
-    "n": 82,
+    "n": 84,
     "w": 48,
     "d": 4,
-    "l": 30,
-    "score": 61.0,
-    "acc": 86.2,
+    "l": 32,
+    "score": 59.5,
+    "acc": 86.1,
     "bpg": 0.89
    }
   },
@@ -174,6 +174,17 @@
    },
    {
     "color": "black",
+    "family": "Ruy Lopez",
+    "n": 8,
+    "w": 3,
+    "d": 0,
+    "l": 5,
+    "score": 37.5,
+    "acc": 84.3,
+    "bpg": 1.0
+   },
+   {
+    "color": "black",
     "family": "Giuoco Piano",
     "n": 8,
     "w": 5,
@@ -182,17 +193,6 @@
     "score": 62.5,
     "acc": 85.9,
     "bpg": 0.62
-   },
-   {
-    "color": "black",
-    "family": "Ruy Lopez",
-    "n": 7,
-    "w": 3,
-    "d": 0,
-    "l": 4,
-    "score": 42.9,
-    "acc": 84.4,
-    "bpg": 0.86
    },
    {
     "color": "black",
@@ -316,6 +316,17 @@
     "bpg": 1.0
    },
    {
+    "color": "black",
+    "family": "Vienna",
+    "n": 2,
+    "w": 1,
+    "d": 0,
+    "l": 1,
+    "score": 50.0,
+    "acc": 84.0,
+    "bpg": 1.0
+   },
+   {
     "color": "white",
     "family": "Nimzowitsch Larsen",
     "n": 2,
@@ -402,17 +413,6 @@
     "score": 100.0,
     "acc": 84.2,
     "bpg": 1.0
-   },
-   {
-    "color": "black",
-    "family": "Vienna",
-    "n": 1,
-    "w": 1,
-    "d": 0,
-    "l": 0,
-    "score": 100.0,
-    "acc": 87.0,
-    "bpg": 2.0
    },
    {
     "color": "black",
@@ -1237,8 +1237,8 @@
  "blunder_why": {
   "blitz": {
    "tactic-allowed": 57,
-   "hung-piece": 52,
-   "missed-threat": 10,
+   "hung-piece": 53,
+   "missed-threat": 11,
    "bad-trade": 9,
    "allowed-mate": 4
   },
@@ -1260,7 +1260,7 @@
  "blunder_phase": {
   "blitz": {
    "opening": 23,
-   "middlegame": 87,
+   "middlegame": 89,
    "endgame": 22
   },
   "bullet": {
@@ -1276,8 +1276,8 @@
  },
  "losses_how": {
   "blitz": {
-   "timeout": 7,
-   "resigned": 15,
+   "timeout": 8,
+   "resigned": 16,
    "abandoned": 8,
    "checkmated": 28,
    "aborted": 1
@@ -1297,8 +1297,8 @@
  },
  "time_trouble": {
   "blitz": {
-   "blunders_low_clock": 25,
-   "blunders_total": 132
+   "blunders_low_clock": 26,
+   "blunders_total": 134
   },
   "bullet": {
    "blunders_low_clock": 205,
