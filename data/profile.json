@@ -1,13 +1,13 @@
 {
  "user": "xxrolypolyxx",
- "updated": "2026-12-19T15:20+00:00",
+ "updated": "2026-12-20T15:30+00:00",
  "ratings": {
   "rapid": {
    "now": 1199,
    "best": 1214
   },
   "bullet": {
-   "now": 687,
+   "now": 678,
    "best": 736
   },
   "blitz": {
@@ -47,22 +47,22 @@
   },
   "bullet": {
    "all": {
-    "n": 200,
+    "n": 201,
     "w": 101,
     "d": 8,
-    "l": 91,
-    "score": 52.5,
-    "acc": 83.5,
-    "bpg": 1.4
+    "l": 92,
+    "score": 52.2,
+    "acc": 83.6,
+    "bpg": 1.39
    },
    "white": {
-    "n": 96,
+    "n": 97,
     "w": 52,
     "d": 5,
-    "l": 39,
-    "score": 56.8,
-    "acc": 84.0,
-    "bpg": 1.67
+    "l": 40,
+    "score": 56.2,
+    "acc": 84.1,
+    "bpg": 1.65
    },
    "black": {
     "n": 104,
@@ -670,6 +670,17 @@
     "bpg": 1.0
    },
    {
+    "color": "white",
+    "family": "Indian Game",
+    "n": 3,
+    "w": 2,
+    "d": 0,
+    "l": 1,
+    "score": 66.7,
+    "acc": 87.1,
+    "bpg": 0.67
+   },
+   {
     "color": "black",
     "family": "Four Knights",
     "n": 2,
@@ -722,17 +733,6 @@
     "l": 1,
     "score": 50.0,
     "acc": 78.8,
-    "bpg": 1.0
-   },
-   {
-    "color": "white",
-    "family": "Indian Game",
-    "n": 2,
-    "w": 2,
-    "d": 0,
-    "l": 0,
-    "score": 100.0,
-    "acc": 87.2,
     "bpg": 1.0
    },
    {
@@ -1284,7 +1284,7 @@
   },
   "bullet": {
    "checkmated": 29,
-   "timeout": 42,
+   "timeout": 43,
    "resigned": 18,
    "abandoned": 2
   },
