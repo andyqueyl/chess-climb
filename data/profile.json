@@ -1,37 +1,37 @@
 {
  "user": "xxrolypolyxx",
- "updated": "2026-12-25T16:59+00:00",
+ "updated": "2026-12-26T15:59+00:00",
  "ratings": {
   "rapid": {
-   "now": 1199,
+   "now": 1189,
    "best": 1214
   },
   "bullet": {
-   "now": 660,
+   "now": 644,
    "best": 736
   },
   "blitz": {
-   "now": 744,
+   "now": 737,
    "best": 800
   }
  },
  "by_class": {
   "blitz": {
    "all": {
-    "n": 204,
+    "n": 205,
     "w": 117,
     "d": 10,
-    "l": 77,
-    "score": 59.8,
+    "l": 78,
+    "score": 59.5,
     "acc": 86.8,
-    "bpg": 0.83
+    "bpg": 0.82
    },
    "white": {
-    "n": 105,
+    "n": 106,
     "w": 62,
     "d": 6,
-    "l": 37,
-    "score": 61.9,
+    "l": 38,
+    "score": 61.3,
     "acc": 87.3,
     "bpg": 0.73
    },
@@ -47,41 +47,41 @@
   },
   "bullet": {
    "all": {
-    "n": 207,
-    "w": 103,
-    "d": 8,
-    "l": 96,
-    "score": 51.7,
-    "acc": 83.5,
-    "bpg": 1.4
+    "n": 214,
+    "w": 105,
+    "d": 9,
+    "l": 100,
+    "score": 51.2,
+    "acc": 83.4,
+    "bpg": 1.37
    },
    "white": {
-    "n": 99,
+    "n": 102,
     "w": 54,
     "d": 5,
-    "l": 40,
-    "score": 57.1,
-    "acc": 84.0,
-    "bpg": 1.64
+    "l": 43,
+    "score": 55.4,
+    "acc": 84.1,
+    "bpg": 1.61
    },
    "black": {
-    "n": 108,
-    "w": 49,
-    "d": 3,
-    "l": 56,
-    "score": 46.8,
-    "acc": 83.0,
-    "bpg": 1.19
+    "n": 112,
+    "w": 51,
+    "d": 4,
+    "l": 57,
+    "score": 47.3,
+    "acc": 82.9,
+    "bpg": 1.16
    }
   },
   "rapid": {
    "all": {
-    "n": 107,
+    "n": 108,
     "w": 66,
     "d": 10,
-    "l": 31,
-    "score": 66.4,
-    "acc": 87.7,
+    "l": 32,
+    "score": 65.7,
+    "acc": 87.6,
     "bpg": 0.99
    },
    "white": {
@@ -94,12 +94,12 @@
     "bpg": 1.1
    },
    "black": {
-    "n": 49,
+    "n": 50,
     "w": 31,
     "d": 5,
-    "l": 13,
-    "score": 68.4,
-    "acc": 87.2,
+    "l": 14,
+    "score": 67.0,
+    "acc": 87.0,
     "bpg": 0.86
    }
   }
@@ -120,13 +120,13 @@
    {
     "color": "white",
     "family": "London System",
-    "n": 21,
+    "n": 22,
     "w": 10,
     "d": 3,
-    "l": 8,
-    "score": 54.8,
-    "acc": 85.7,
-    "bpg": 1.0
+    "l": 9,
+    "score": 52.3,
+    "acc": 86.0,
+    "bpg": 0.95
    },
    {
     "color": "black",
@@ -485,24 +485,24 @@
    {
     "color": "white",
     "family": "Queens Pawn",
-    "n": 26,
+    "n": 28,
     "w": 13,
     "d": 2,
-    "l": 11,
-    "score": 53.8,
-    "acc": 84.3,
-    "bpg": 1.15
+    "l": 13,
+    "score": 50.0,
+    "acc": 84.4,
+    "bpg": 1.11
    },
    {
     "color": "black",
     "family": "Modern",
-    "n": 21,
+    "n": 22,
     "w": 9,
-    "d": 0,
+    "d": 1,
     "l": 12,
-    "score": 42.9,
+    "score": 43.2,
     "acc": 82.5,
-    "bpg": 1.38
+    "bpg": 1.36
    },
    {
     "color": "white",
@@ -539,6 +539,17 @@
    },
    {
     "color": "white",
+    "family": "Englund Gambit",
+    "n": 12,
+    "w": 6,
+    "d": 1,
+    "l": 5,
+    "score": 54.2,
+    "acc": 85.1,
+    "bpg": 1.58
+   },
+   {
+    "color": "white",
     "family": "Nimzowitsch Larsen",
     "n": 12,
     "w": 10,
@@ -547,17 +558,6 @@
     "score": 87.5,
     "acc": 83.6,
     "bpg": 1.58
-   },
-   {
-    "color": "white",
-    "family": "Englund Gambit",
-    "n": 11,
-    "w": 6,
-    "d": 1,
-    "l": 4,
-    "score": 59.1,
-    "acc": 84.9,
-    "bpg": 1.64
    },
    {
     "color": "black",
@@ -584,12 +584,23 @@
    {
     "color": "black",
     "family": "Reti Opening",
-    "n": 6,
-    "w": 2,
+    "n": 7,
+    "w": 3,
     "d": 0,
     "l": 4,
+    "score": 42.9,
+    "acc": 83.3,
+    "bpg": 1.57
+   },
+   {
+    "color": "black",
+    "family": "Kings Pawn",
+    "n": 6,
+    "w": 1,
+    "d": 2,
+    "l": 3,
     "score": 33.3,
-    "acc": 84.0,
+    "acc": 61.1,
     "bpg": 1.83
    },
    {
@@ -605,14 +616,14 @@
    },
    {
     "color": "black",
-    "family": "Kings Pawn",
+    "family": "Three Knights",
     "n": 5,
     "w": 1,
-    "d": 2,
-    "l": 2,
-    "score": 40.0,
-    "acc": 60.9,
-    "bpg": 2.0
+    "d": 0,
+    "l": 4,
+    "score": 20.0,
+    "acc": 86.8,
+    "bpg": 0.6
    },
    {
     "color": "white",
@@ -646,17 +657,6 @@
     "score": 50.0,
     "acc": 87.1,
     "bpg": 1.25
-   },
-   {
-    "color": "black",
-    "family": "Three Knights",
-    "n": 4,
-    "w": 0,
-    "d": 0,
-    "l": 4,
-    "score": 0.0,
-    "acc": 86.8,
-    "bpg": 0.75
    },
    {
     "color": "black",
@@ -1004,12 +1004,12 @@
    {
     "color": "black",
     "family": "Englund Gambit",
-    "n": 7,
+    "n": 8,
     "w": 3,
     "d": 1,
-    "l": 3,
-    "score": 50.0,
-    "acc": 87.5,
+    "l": 4,
+    "score": 43.8,
+    "acc": 86.3,
     "bpg": 1.0
    },
    {
@@ -1265,15 +1265,15 @@
    "allowed-mate": 9
   },
   "bullet": {
-   "allowed-mate": 12,
-   "tactic-allowed": 115,
-   "hung-piece": 120,
+   "allowed-mate": 13,
+   "tactic-allowed": 116,
+   "hung-piece": 122,
    "bad-trade": 31,
    "missed-threat": 12
   },
   "rapid": {
    "hung-piece": 45,
-   "tactic-allowed": 39,
+   "tactic-allowed": 40,
    "bad-trade": 10,
    "missed-threat": 8,
    "allowed-mate": 4
@@ -1286,13 +1286,13 @@
    "endgame": 25
   },
   "bullet": {
-   "opening": 61,
+   "opening": 64,
    "middlegame": 164,
-   "endgame": 65
+   "endgame": 66
   },
   "rapid": {
    "opening": 26,
-   "middlegame": 66,
+   "middlegame": 67,
    "endgame": 14
   }
  },
@@ -1301,18 +1301,18 @@
    "timeout": 10,
    "resigned": 17,
    "abandoned": 14,
-   "checkmated": 35,
+   "checkmated": 36,
    "aborted": 1
   },
   "bullet": {
-   "checkmated": 30,
-   "timeout": 46,
+   "checkmated": 31,
+   "timeout": 47,
    "resigned": 18,
-   "abandoned": 2
+   "abandoned": 4
   },
   "rapid": {
    "resigned": 11,
-   "abandoned": 3,
+   "abandoned": 4,
    "timeout": 5,
    "checkmated": 12
   }
@@ -1323,12 +1323,12 @@
    "blunders_total": 169
   },
   "bullet": {
-   "blunders_low_clock": 219,
-   "blunders_total": 290
+   "blunders_low_clock": 221,
+   "blunders_total": 294
   },
   "rapid": {
    "blunders_low_clock": 9,
-   "blunders_total": 106
+   "blunders_total": 107
   }
  }
 }
