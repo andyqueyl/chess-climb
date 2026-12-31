@@ -1,77 +1,77 @@
 {
  "user": "xxrolypolyxx",
- "updated": "2026-12-30T17:26+00:00",
+ "updated": "2026-12-31T17:41+00:00",
  "ratings": {
   "rapid": {
    "now": 1189,
    "best": 1214
   },
   "bullet": {
-   "now": 652,
+   "now": 660,
    "best": 736
   },
   "blitz": {
-   "now": 832,
-   "best": 832
+   "now": 843,
+   "best": 875
   }
  },
  "by_class": {
   "blitz": {
    "all": {
-    "n": 245,
-    "w": 143,
-    "d": 10,
-    "l": 92,
-    "score": 60.4,
+    "n": 266,
+    "w": 153,
+    "d": 12,
+    "l": 101,
+    "score": 59.8,
     "acc": 86.5,
-    "bpg": 0.78
+    "bpg": 0.79
    },
    "white": {
-    "n": 126,
-    "w": 74,
-    "d": 6,
-    "l": 46,
-    "score": 61.1,
+    "n": 136,
+    "w": 79,
+    "d": 7,
+    "l": 50,
+    "score": 60.7,
     "acc": 87.4,
-    "bpg": 0.71
+    "bpg": 0.73
    },
    "black": {
-    "n": 119,
-    "w": 69,
-    "d": 4,
-    "l": 46,
-    "score": 59.7,
-    "acc": 85.7,
-    "bpg": 0.86
+    "n": 130,
+    "w": 74,
+    "d": 5,
+    "l": 51,
+    "score": 58.8,
+    "acc": 85.6,
+    "bpg": 0.85
    }
   },
   "bullet": {
    "all": {
-    "n": 223,
-    "w": 110,
-    "d": 9,
-    "l": 104,
-    "score": 51.3,
+    "n": 230,
+    "w": 113,
+    "d": 11,
+    "l": 106,
+    "score": 51.5,
     "acc": 83.6,
     "bpg": 1.34
    },
    "white": {
-    "n": 107,
-    "w": 57,
+    "n": 111,
+    "w": 60,
     "d": 5,
-    "l": 45,
-    "score": 55.6,
-    "acc": 84.1,
-    "bpg": 1.56
+    "l": 46,
+    "score": 56.3,
+    "acc": 84.2,
+    "bpg": 1.57
    },
    "black": {
-    "n": 116,
+    "n": 119,
     "w": 53,
-    "d": 4,
-    "l": 59,
-    "score": 47.4,
+    "d": 6,
+    "l": 60,
+    "score": 47.1,
     "acc": 83.1,
-    "bpg": 1.14
+    "bpg": 1.13
    }
   },
   "rapid": {
@@ -109,46 +109,46 @@
    {
     "color": "white",
     "family": "Queens Pawn",
-    "n": 57,
-    "w": 33,
-    "d": 2,
-    "l": 22,
-    "score": 59.6,
+    "n": 61,
+    "w": 35,
+    "d": 3,
+    "l": 23,
+    "score": 59.8,
     "acc": 87.7,
-    "bpg": 0.67
+    "bpg": 0.72
    },
    {
     "color": "white",
     "family": "London System",
-    "n": 25,
-    "w": 12,
+    "n": 29,
+    "w": 14,
     "d": 3,
-    "l": 10,
-    "score": 54.0,
-    "acc": 85.9,
-    "bpg": 1.0
+    "l": 12,
+    "score": 53.4,
+    "acc": 86.2,
+    "bpg": 0.93
    },
    {
     "color": "black",
     "family": "Englund Gambit",
-    "n": 21,
-    "w": 11,
+    "n": 24,
+    "w": 14,
     "d": 2,
     "l": 8,
-    "score": 57.1,
-    "acc": 87.4,
-    "bpg": 0.76
+    "score": 62.5,
+    "acc": 87.1,
+    "bpg": 0.79
    },
    {
     "color": "black",
     "family": "Giuoco Piano",
-    "n": 15,
+    "n": 16,
     "w": 7,
-    "d": 0,
+    "d": 1,
     "l": 8,
-    "score": 46.7,
-    "acc": 86.0,
-    "bpg": 1.2
+    "score": 46.9,
+    "acc": 85.5,
+    "bpg": 1.25
    },
    {
     "color": "black",
@@ -175,57 +175,57 @@
    {
     "color": "white",
     "family": "Indian Game",
+    "n": 12,
+    "w": 5,
+    "d": 0,
+    "l": 7,
+    "score": 41.7,
+    "acc": 85.9,
+    "bpg": 1.08
+   },
+   {
+    "color": "black",
+    "family": "Scotch",
     "n": 11,
     "w": 5,
     "d": 0,
     "l": 6,
     "score": 45.5,
-    "acc": 85.6,
-    "bpg": 1.0
+    "acc": 86.1,
+    "bpg": 0.55
    },
    {
     "color": "black",
     "family": "Italian",
+    "n": 11,
+    "w": 9,
+    "d": 0,
+    "l": 2,
+    "score": 81.8,
+    "acc": 89.5,
+    "bpg": 0.55
+   },
+   {
+    "color": "black",
+    "family": "Ruy Lopez",
+    "n": 10,
+    "w": 4,
+    "d": 0,
+    "l": 6,
+    "score": 40.0,
+    "acc": 85.2,
+    "bpg": 0.8
+   },
+   {
+    "color": "white",
+    "family": "Englund Gambit",
     "n": 10,
     "w": 9,
     "d": 0,
     "l": 1,
     "score": 90.0,
-    "acc": 90.1,
-    "bpg": 0.5
-   },
-   {
-    "color": "black",
-    "family": "Ruy Lopez",
-    "n": 9,
-    "w": 4,
-    "d": 0,
-    "l": 5,
-    "score": 44.4,
-    "acc": 85.2,
-    "bpg": 0.89
-   },
-   {
-    "color": "white",
-    "family": "Englund Gambit",
-    "n": 9,
-    "w": 8,
-    "d": 0,
-    "l": 1,
-    "score": 88.9,
-    "acc": 89.9,
-    "bpg": 0.44
-   },
-   {
-    "color": "black",
-    "family": "Scotch",
-    "n": 8,
-    "w": 4,
-    "d": 0,
-    "l": 4,
-    "score": 50.0,
-    "acc": 86.5,
-    "bpg": 0.38
+    "acc": 89.7,
+    "bpg": 0.4
    },
    {
     "color": "black",
@@ -247,6 +247,17 @@
     "l": 2,
     "score": 50.0,
     "acc": 79.8,
+    "bpg": 0.75
+   },
+   {
+    "color": "black",
+    "family": "Bishops Opening",
+    "n": 4,
+    "w": 3,
+    "d": 0,
+    "l": 1,
+    "score": 75.0,
+    "acc": 87.5,
     "bpg": 0.75
    },
    {
@@ -291,17 +302,6 @@
     "l": 0,
     "score": 83.3,
     "acc": 88.9,
-    "bpg": 1.0
-   },
-   {
-    "color": "black",
-    "family": "Bishops Opening",
-    "n": 3,
-    "w": 3,
-    "d": 0,
-    "l": 0,
-    "score": 100.0,
-    "acc": 89.3,
     "bpg": 1.0
    },
    {
@@ -501,19 +501,30 @@
     "score": 100.0,
     "acc": 86.6,
     "bpg": 2.0
+   },
+   {
+    "color": "black",
+    "family": "Queens Pawn",
+    "n": 1,
+    "w": 1,
+    "d": 0,
+    "l": 0,
+    "score": 100.0,
+    "acc": 90.3,
+    "bpg": 0.0
    }
   ],
   "bullet": [
    {
     "color": "white",
     "family": "Queens Pawn",
-    "n": 31,
-    "w": 15,
+    "n": 32,
+    "w": 16,
     "d": 2,
     "l": 14,
-    "score": 51.6,
+    "score": 53.1,
     "acc": 84.3,
-    "bpg": 1.06
+    "bpg": 1.19
    },
    {
     "color": "black",
@@ -529,35 +540,35 @@
    {
     "color": "white",
     "family": "London System",
-    "n": 18,
-    "w": 11,
+    "n": 19,
+    "w": 12,
     "d": 1,
     "l": 6,
-    "score": 63.9,
-    "acc": 84.0,
-    "bpg": 1.83
+    "score": 65.8,
+    "acc": 84.2,
+    "bpg": 1.74
    },
    {
     "color": "black",
     "family": "Englund Gambit",
-    "n": 15,
+    "n": 16,
     "w": 11,
-    "d": 0,
+    "d": 1,
     "l": 4,
-    "score": 73.3,
-    "acc": 83.4,
-    "bpg": 0.53
+    "score": 71.9,
+    "acc": 83.8,
+    "bpg": 0.5
    },
    {
     "color": "white",
     "family": "Englund Gambit",
-    "n": 13,
+    "n": 14,
     "w": 6,
     "d": 1,
-    "l": 6,
-    "score": 50.0,
-    "acc": 84.8,
-    "bpg": 1.54
+    "l": 7,
+    "score": 46.4,
+    "acc": 84.9,
+    "bpg": 1.57
    },
    {
     "color": "white",
@@ -573,13 +584,13 @@
    {
     "color": "white",
     "family": "Nimzowitsch Larsen",
-    "n": 12,
-    "w": 10,
+    "n": 13,
+    "w": 11,
     "d": 1,
     "l": 1,
-    "score": 87.5,
-    "acc": 83.6,
-    "bpg": 1.58
+    "score": 88.5,
+    "acc": 84.2,
+    "bpg": 1.46
    },
    {
     "color": "black",
@@ -626,6 +637,17 @@
     "bpg": 1.57
    },
    {
+    "color": "black",
+    "family": "Scotch",
+    "n": 5,
+    "w": 2,
+    "d": 0,
+    "l": 3,
+    "score": 40.0,
+    "acc": 85.7,
+    "bpg": 1.2
+   },
+   {
     "color": "white",
     "family": "Owens",
     "n": 5,
@@ -667,17 +689,6 @@
     "l": 2,
     "score": 50.0,
     "acc": 81.2,
-    "bpg": 1.25
-   },
-   {
-    "color": "black",
-    "family": "Scotch",
-    "n": 4,
-    "w": 2,
-    "d": 0,
-    "l": 2,
-    "score": 50.0,
-    "acc": 87.1,
     "bpg": 1.25
    },
    {
@@ -976,6 +987,17 @@
     "score": 0.0,
     "acc": 79.0,
     "bpg": 0.0
+   },
+   {
+    "color": "black",
+    "family": "Kings Gambit",
+    "n": 1,
+    "w": 0,
+    "d": 1,
+    "l": 0,
+    "score": 50.0,
+    "acc": 84.8,
+    "bpg": 2.0
    }
   ],
   "rapid": [
@@ -1280,17 +1302,17 @@
  },
  "blunder_why": {
   "blitz": {
-   "tactic-allowed": 68,
-   "hung-piece": 84,
+   "tactic-allowed": 75,
+   "hung-piece": 93,
    "missed-threat": 15,
-   "bad-trade": 14,
-   "allowed-mate": 10
+   "bad-trade": 16,
+   "allowed-mate": 11
   },
   "bullet": {
    "allowed-mate": 13,
-   "tactic-allowed": 119,
-   "hung-piece": 124,
-   "bad-trade": 31,
+   "tactic-allowed": 123,
+   "hung-piece": 129,
+   "bad-trade": 32,
    "missed-threat": 12
   },
   "rapid": {
@@ -1303,14 +1325,14 @@
  },
  "blunder_phase": {
   "blitz": {
-   "opening": 33,
-   "middlegame": 132,
-   "endgame": 26
+   "opening": 37,
+   "middlegame": 142,
+   "endgame": 31
   },
   "bullet": {
-   "opening": 64,
-   "middlegame": 169,
-   "endgame": 66
+   "opening": 65,
+   "middlegame": 176,
+   "endgame": 68
   },
   "rapid": {
    "opening": 26,
@@ -1320,15 +1342,15 @@
  },
  "losses_how": {
   "blitz": {
-   "timeout": 13,
-   "resigned": 21,
-   "abandoned": 16,
-   "checkmated": 41,
+   "timeout": 14,
+   "resigned": 24,
+   "abandoned": 18,
+   "checkmated": 44,
    "aborted": 1
   },
   "bullet": {
    "checkmated": 32,
-   "timeout": 50,
+   "timeout": 52,
    "resigned": 18,
    "abandoned": 4
   },
@@ -1341,12 +1363,12 @@
  },
  "time_trouble": {
   "blitz": {
-   "blunders_low_clock": 41,
-   "blunders_total": 191
+   "blunders_low_clock": 51,
+   "blunders_total": 210
   },
   "bullet": {
-   "blunders_low_clock": 225,
-   "blunders_total": 299
+   "blunders_low_clock": 229,
+   "blunders_total": 309
   },
   "rapid": {
    "blunders_low_clock": 9,
